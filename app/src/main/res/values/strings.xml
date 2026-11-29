@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">X Launcher</string>
+    <string name="crash_report_title">Previous Session Crash Report</string>
+    <string name="crash_report_subtitle">X Launcher detected an unexpected termination during the last session. You can select or copy the diagnostic log below.</string>
+    <string name="crash_report_copy">Copy Report</string>
+    <string name="crash_report_copied">Copied to Clipboard</string>
+    <string name="crash_report_dismiss">Dismiss</string>
+    <string name="crash_report_icon_desc">Crash report warning</string>
+</resources>

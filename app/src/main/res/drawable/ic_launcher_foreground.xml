@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing liquid glass base ring -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.9,28 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#4000F0FF" />
+
+    <!-- Left-to-Right diagonal wing of the X -->
+    <path
+        android:pathData="M33,31 C35,29 38,29 41,32 L74,74 C77,77 75,80 71,80 L65,80 C62,80 60,78 58,76 L31,41 C29,38 30,34 33,31 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:angle="45"
+                android:startColor="#00E5FF"
+                android:endColor="#7C4DFF"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- Right-to-Left diagonal wing of the X -->
+    <path
+        android:pathData="M75,31 C77,34 78,38 76,41 L49,76 C47,78 45,80 42,80 L36,80 C32,80 30,77 33,74 L66,32 C69,29 72,29 75,31 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:angle="135"
+                android:startColor="#FFFFFF"
+                android:endColor="#00B0FF"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- Specular core diamond highlight -->
+    <path
+        android:pathData="M54,49 L59,54 L54,59 L49,54 Z"
+        android:fillColor="#FFFFFFFF" />
+
+    <!-- Liquid glass edge stroke highlight -->
+    <path
+        android:pathData="M34,32 L67,73"
+        android:strokeWidth="1.5"
+        android:strokeColor="#CCFFFFFF" />
+</vector>

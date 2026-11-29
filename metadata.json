@@ -1,0 +1,6 @@
+{
+  "name": "X Launcher",
+  "description": "High-performance landscape PS5-style game launcher with Liquid Glass aesthetics, gamepad navigation, and custom wallpaper engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
